@@ -12,6 +12,7 @@ export const AESOTERIC_PROVIDER_DEFINITION = Object.freeze({
     defaults: Object.freeze({
         custom_url: 'https://api.aesoteric.ai/v1',
         custom_model: 'DeepSeek-V4.1-Flash-1017-aeso',
+        custom_exclude_body: '- top_k\n- logit_bias\n- n\n- logprobs\n- top_logprobs',
     }),
     models: Object.freeze({
         mode: 'discover',
@@ -25,6 +26,16 @@ export const AESOTERIC_PROVIDER_DEFINITION = Object.freeze({
     auth: Object.freeze({
         mode: 'bearer',
         required: true,
+    }),
+    controls: Object.freeze({
+        hide: Object.freeze([
+            'web_search',
+            'n',
+            'top_k',
+            'logit_bias',
+            'verbosity',
+            'request_images',
+        ]),
     }),
     documentationUrl: 'https://docs.aesoteric.ai',
     supportUrl: 'https://app.aesoteric.ai/keys',
