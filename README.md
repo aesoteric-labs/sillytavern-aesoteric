@@ -29,6 +29,7 @@ Official [SillyTavern](https://github.com/SillyTavern/SillyTavern) Custom Provid
 
 - This extension registers a declarative provider definition only. It never reads, stores, or transmits your API key — SillyTavern's built-in secret vault binds and sends your key directly to `https://api.aesoteric.ai/v1`.
 - Aesoteric operates with zero data retention (`zero_data_retention: true`).
+- Sends a static `X-Title: sillytavern-aesoteric` header on requests to `api.aesoteric.ai` for aggregate client-compatibility metrics; no identifiers or telemetry are sent.
 - Pricing, rate limits, and API documentation: [docs.aesoteric.ai](https://docs.aesoteric.ai) | [app.aesoteric.ai/models](https://app.aesoteric.ai/models).
 
 ## License
