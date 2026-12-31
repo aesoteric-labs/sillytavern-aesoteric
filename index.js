@@ -11,7 +11,7 @@ export const AESOTERIC_PROVIDER_DEFINITION = Object.freeze({
     label: 'Aesoteric',
     defaults: Object.freeze({
         custom_url: 'https://api.aesoteric.ai/v1',
-        custom_model: 'DeepSeek-V4.1-Flash-1017-aeso',
+        custom_model: 'DeepSeek-V4.1-Flash-1214-aeso',
         custom_include_headers: 'X-Title: sillytavern-aesoteric',
         custom_exclude_body: '- top_k\n- logit_bias\n- n\n- logprobs\n- top_logprobs',
     }),
@@ -19,8 +19,8 @@ export const AESOTERIC_PROVIDER_DEFINITION = Object.freeze({
         mode: 'discover',
         suggestions: Object.freeze([
             Object.freeze({
-                id: 'DeepSeek-V4.1-Flash-1017-aeso',
-                label: 'DeepSeek-V4.1-Flash-1017-aeso (1M, Uncensored)',
+                id: 'DeepSeek-V4.1-Flash-1214-aeso',
+                label: 'DeepSeek-V4.1-Flash-1214-aeso (1M, Uncensored)',
             }),
         ]),
     }),
@@ -38,7 +38,7 @@ export const AESOTERIC_PROVIDER_DEFINITION = Object.freeze({
             'request_images',
         ]),
     }),
-    documentationUrl: 'https://docs.aesoteric.ai',
+    documentationUrl: 'https://docs.aesoteric.ai/sillytavern',
     supportUrl: 'https://app.aesoteric.ai/keys',
     note: 'Uncensored 1M-context DeepSeek-V4.1-Flash with zero data retention. Get an API key at app.aesoteric.ai/keys.',
 });

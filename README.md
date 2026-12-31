@@ -1,6 +1,6 @@
 # Aesoteric for SillyTavern
 
-Official [SillyTavern](https://github.com/SillyTavern/SillyTavern) Custom Provider extension for [Aesoteric](https://aesoteric.ai) — serving uncensored, 1M-context `DeepSeek-V4.1-Flash-1017-aeso` with zero data retention over an OpenAI-compatible API.
+Official [SillyTavern](https://github.com/SillyTavern/SillyTavern) Custom Provider extension for [Aesoteric](https://aesoteric.ai) — serving uncensored, 1M-context `DeepSeek-V4.1-Flash-1214-aeso` with zero data retention over an OpenAI-compatible API.
 
 ## Install
 
@@ -18,7 +18,7 @@ Official [SillyTavern](https://github.com/SillyTavern/SillyTavern) Custom Provid
 2. Open **API Connections** (plug icon) → select **Chat Completion**.
 3. Under **Chat Completion Source** → **Custom Providers**, choose **Aesoteric**.
 4. Enter or select your Aesoteric API key and click **Connect**.
-5. Pick `DeepSeek-V4.1-Flash-1017-aeso` (or any live model fetched from `https://api.aesoteric.ai/v1/models`).
+5. Pick `DeepSeek-V4.1-Flash-1214-aeso` (or any live model fetched from `https://api.aesoteric.ai/v1/models`).
 
 ## Requirements & Compatibility
 
@@ -30,7 +30,7 @@ Official [SillyTavern](https://github.com/SillyTavern/SillyTavern) Custom Provid
 - This extension registers a declarative provider definition only. It never reads, stores, or transmits your API key — SillyTavern's built-in secret vault binds and sends your key directly to `https://api.aesoteric.ai/v1`.
 - Aesoteric operates with zero data retention (`zero_data_retention: true`).
 - Sends a static `X-Title: sillytavern-aesoteric` header on requests to `api.aesoteric.ai` for aggregate client-compatibility metrics; no identifiers or telemetry are sent.
-- Pricing, rate limits, and API documentation: [docs.aesoteric.ai](https://docs.aesoteric.ai) | [app.aesoteric.ai/models](https://app.aesoteric.ai/models).
+- Setup guide, pricing, and API documentation: [docs.aesoteric.ai/sillytavern](https://docs.aesoteric.ai/sillytavern) | [app.aesoteric.ai/models](https://app.aesoteric.ai/models) | [app.aesoteric.ai/keys](https://app.aesoteric.ai/keys).
 
 ## License
 
